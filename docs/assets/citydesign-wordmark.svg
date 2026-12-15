@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120">
+<defs>
+<linearGradient id="cdGreen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9ffe9"/><stop offset=".48" stop-color="#2df28b"/><stop offset="1" stop-color="#00a96d"/></linearGradient>
+<linearGradient id="cdBuilding" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5fff9"/><stop offset=".55" stop-color="#9dd9d0"/><stop offset="1" stop-color="#153c49"/></linearGradient>
+<symbol id="citydesignMark" viewBox="0 0 160 120">
+<g fill="none" stroke="#55efa0" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity=".95"><path d="M4 35h23l9 9h20M2 63h30l10-10h18M12 91h27l12-10h12M156 34h-19l-9 9h-10M158 62h-28l-9-9h-16M148 91h-26l-10-10H98"/><circle cx="4" cy="35" r="3.5" fill="#0c3028"/><circle cx="2" cy="63" r="3.5" fill="#0c3028"/><circle cx="12" cy="91" r="3.5" fill="#0c3028"/><circle cx="156" cy="34" r="3.5" fill="#0c3028"/><circle cx="158" cy="62" r="3.5" fill="#0c3028"/><circle cx="148" cy="91" r="3.5" fill="#0c3028"/></g>
+<path d="M38 66c-13 0-22-9-22-21 0-11 9-20 21-20 5 0 9 2 13 5C54 17 66 8 81 8c18 0 32 13 33 30 12 1 21 10 21 22 0 12-10 22-23 22H42" fill="#07392f" fill-opacity=".35" stroke="url(#cdGreen)" stroke-width="4.2" stroke-linejoin="round"/>
+<g stroke="#e9fff4" stroke-width="2" stroke-linejoin="round"><path d="M45 88V57l11-7v38Z" fill="url(#cdBuilding)"/><path d="M61 88V38l13-9v59Z" fill="#effff7"/><path d="M76 88V19l14-10v79Z" fill="url(#cdBuilding)"/><path d="M93 88V49l12-7v46Z" fill="#d5f7e9"/><path d="M108 88V58l10-6v36Z" fill="url(#cdBuilding)"/></g>
+<g stroke="#17c879" stroke-width="1.7" opacity=".95"><path d="M49 63h5m-5 7h5m-5 7h5M66 48h5m-5 7h5m-5 7h5m-5 7h5M81 30h7m-7 7h7m-7 7h7m-7 7h7m-7 7h7m-7 7h7M97 57h6m-6 7h6m-6 7h6"/></g>
+<path d="M28 91c26 21 86 13 108-10 6-7 7-13 3-19-9 21-45 33-84 31-15-1-26-4-34-9-6 2-4 5 7 7Z" fill="none" stroke="url(#cdGreen)" stroke-width="5" stroke-linecap="round"/>
+</symbol>
+</defs>
+<use href="#citydesignMark"/>
+</svg>
